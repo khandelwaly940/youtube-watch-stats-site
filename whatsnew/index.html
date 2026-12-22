@@ -8,7 +8,7 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f172a">
   <meta property="og:title" content="What's New in YouTube Watch Stats">
-  <meta property="og:description" content="Continue Watching, more reliable tracking, clearer history, and every previous YouTube Watch Stats release.">
+  <meta property="og:description" content="Dark mode, separate video ad time, Firefox support and earlier releases of YouTube Watch Stats.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ytstats.yashkhandelwal.me/whatsnew/">
   <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/og-image.png">
@@ -17,6 +17,7 @@
   <link rel="icon" href="/assets/logo.png">
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/updates.css">
 </head>
 <body>
   <header class="site-header">
@@ -29,21 +30,54 @@
 
   <main>
     <article class="release-shell">
-      <header class="release-page-header">
-        <p class="eyebrow">Product updates</p>
-        <h1>What's New</h1>
-        <p class="lede">New features, meaningful improvements, and the complete release history of YouTube Watch Stats.</p>
+      <header class="updates-heading">
+        <h1>What's New <span>in v3.0</span></h1>
+        <a href="#previous-updates-title">Previous versions ↓</a>
       </header>
 
-      <section class="release-current" aria-labelledby="release-25-title">
-        <header class="release-current-header">
-          <div>
-            <p class="release-version">Latest update · v2.5</p>
-            <h2 id="release-25-title">Continue where you left off, with clearer stats.</h2>
-          </div>
-          <span class="release-date">Current release</span>
-        </header>
+      <section class="night" aria-labelledby="mode-title">
+        <div class="intro">
+          <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+            <path fill="#e6efff" d="M24 4a22 22 0 1 0 24 31A24 24 0 0 1 24 4Z"/>
+            <path fill="#9bc5ff" d="M38 3q1 11 11 11-10 0-11 11-1-11-11-11Q37 14 38 3M50 19q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5"/>
+          </svg>
+          <h2 id="mode-title">Dark mode <br>is here.</h2>
+          <p>Choose Light, Dark, or System for the popup and Full Stats.</p>
+          <p class="path">Full Stats <span>›</span> ••• <span>›</span> Appearance</p>
+        </div>
+        <picture class="release-media">
+          <source srcset="/assets/v3.0-dark-mode.png" media="(prefers-reduced-motion: reduce)">
+          <img src="/assets/v3.0-dark-mode.webp" width="720" height="405" alt="The Full Stats Appearance menu changes Watch Stats from Light to Dark mode.">
+        </picture>
+      </section>
 
+      <section class="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">v3.0 Release Notes</h2>
+        <div class="groups">
+          <section>
+            <h3>New Features</h3>
+            <ol>
+              <li><strong>Dark Mode:</strong> Choose Light, Dark, or System for both views.</li>
+              <li><strong>Ad time:</strong> See video ad time separately in Full Stats.</li>
+              <li><strong>Firefox support:</strong> Coming soon to Firefox Add-ons for desktop Firefox 153+.</li>
+            </ol>
+          </section>
+          <section>
+            <h3>Bug Fixes &amp; Improvements</h3>
+            <ol>
+              <li><strong>Reset Today:</strong> Only popup counters reset. History and totals stay intact.</li>
+              <li><strong>Tracking:</strong> Previews no longer add time to paused videos. Shorts loops count time, not extra views.</li>
+              <li><strong>History:</strong> Custom dates stay selected after you reload.</li>
+            </ol>
+          </section>
+        </div>
+      </section>
+
+      <section class="release-archive" aria-labelledby="previous-updates-title">
+        <header class="release-archive-heading"><h2 id="previous-updates-title">Previous versions</h2></header>
+        <details name="versions" class="release-entry">
+          <summary><span class="release-entry-version">v2.5</span><span class="release-entry-title">Continue Watching</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="past">
         <article class="release-featured">
           <div class="release-featured-copy">
             <span class="release-badge">New</span>
@@ -52,7 +86,7 @@
           </div>
           <picture class="release-media">
             <source srcset="/assets/continue-watching.png" media="(prefers-reduced-motion: reduce)">
-            <img src="/assets/continue-watching.webp" width="720" height="405" alt="Continue Watching resumes a video from its saved position.">
+            <img loading="lazy" src="/assets/continue-watching.webp" width="720" height="405" alt="Continue Watching resumes a video from its saved position.">
           </picture>
         </article>
 
@@ -63,12 +97,11 @@
           <article class="release-extra"><h3>Built for long-term history</h3><p>A larger local database carries your existing history forward automatically.</p></article>
           <article class="release-extra"><h3>Safer data controls</h3><p>Preview imports, avoid duplicate merges, and reset today without losing lifetime history.</p></article>
         </div>
-      </section>
 
-      <section class="release-archive" aria-labelledby="previous-updates-title">
-        <header class="release-archive-heading"><h2 id="previous-updates-title">Previous updates</h2><p>Browse every earlier release note preserved inside the extension.</p></header>
+          </div>
+        </details>
 
-        <details class="release-entry">
+        <details name="versions" class="release-entry">
           <summary><span class="release-entry-version">v2.0</span><span class="release-entry-title">A major upgrade to how you explore your stats</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul>
             <li><strong>Date Range Selector:</strong> Filter your stats by 30 days, 90 days, 6 months, 12 months, all time, or any custom date range you choose.</li>
@@ -80,19 +113,19 @@
             <li><strong>Smarter Merge:</strong> Re-importing the same backup file no longer doubles your stats.</li>
           </ul></div>
         </details>
-        <details class="release-entry">
+        <details name="versions" class="release-entry">
           <summary><span class="release-entry-version">v1.5</span><span class="release-entry-title">Shorts tracking fix</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul><li>YouTube changed their internal page structure, which broke Shorts tracking. This update fixes it.</li></ul></div>
         </details>
-        <details class="release-entry">
+        <details name="versions" class="release-entry">
           <summary><span class="release-entry-version">v1.4</span><span class="release-entry-title">Bug fixes &amp; performance</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul><li><strong>Seek Time Fix:</strong> Fixed a bug where seeking forward would incorrectly add watch time.</li><li><strong>Performance:</strong> Optimized tracking logic for better accuracy.</li></ul></div>
         </details>
-        <details class="release-entry">
+        <details name="versions" class="release-entry">
           <summary><span class="release-entry-version">v1.3</span><span class="release-entry-title">New features &amp; improvements</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul><li><strong>Date-wise History:</strong> Video history grouped by date with timestamps.</li><li><strong>Top Channels:</strong> Top 10 channels by watch time.</li><li><strong>Top Videos Filter:</strong> Top videos from the last 30 days.</li><li><strong>Dynamic Stats:</strong> Accurate totals for Active/Archive views.</li></ul></div>
         </details>
-        <details class="release-entry">
+        <details name="versions" class="release-entry">
           <summary><span class="release-entry-version">v1.2</span><span class="release-entry-title">Shorts support &amp; archive</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul><li><strong>Shorts Tracking:</strong> Now tracks YouTube Shorts separately!</li><li><strong>History:</strong> Separate history lists for Videos and Shorts.</li><li><strong>Archive:</strong> Videos older than 1 year are automatically archived.</li></ul></div>
         </details>
@@ -100,6 +133,6 @@
     </article>
   </main>
 
-  <footer class="site-footer"><div><a class="brand brand-small" href="/"><img src="/assets/logo.png" width="30" height="30" alt=""><span>YouTube Watch Stats</span></a><p>YouTube is a trademark of Google LLC. This extension is not affiliated with or endorsed by YouTube or Google.</p></div><nav aria-label="Footer navigation"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="mailto:ytstats@extensions.yashkhandelwal.me">Contact</a></nav></footer>
+  <footer class="site-footer"><div><a class="brand brand-small" href="/"><img src="/assets/logo.png" width="30" height="30" alt=""><span>YouTube Watch Stats</span></a><p>YouTube is a trademark of Google LLC. This extension is not affiliated with or endorsed by YouTube or Google.</p></div><nav aria-label="Footer navigation"><a href="/privacy/">Privacy</a><a href="mailto:ytstats@extensions.yashkhandelwal.me">Contact</a></nav></footer>
 </body>
 </html>

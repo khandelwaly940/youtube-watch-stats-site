@@ -1,0 +1,45 @@
+.hero:before{right:0}
+.hero h1 span{color:#e51c2b}
+html[data-theme=dark] .hero h1 span{color:#ff515a}
+.version-link:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3546;margin:0 11px 1px 4px;box-shadow:0 0 0 4px #ff35461a,0 0 12px #ff354680}
+.hero .alternate{display:inline-flex;align-items:center;gap:6px;min-height:28px;font-size:13px;font-weight:600}
+.hero .alternate:after{content:"";height:6px;width:6px;border-top:1.6px solid;border-right:1.6px solid;transform:rotate(45deg)}
+.peek{position:relative;margin:68px auto 0;width:100%;max-width:600px;--cat:clamp(112px,26%,150px);--s:clamp(20px,3vw,36px)}
+.kit,.paws{position:absolute;width:var(--cat);right:9%;top:0;transform:translateY(-76%);pointer-events:none}
+.kit{clip-path:inset(-10% 0 23%);overflow:visible}
+.face,.gaze{transform-origin:90px 85px;transition:transform .35s ease}
+.gaze{transform-origin:90px 57px}
+.sheet{position:relative;border:1px solid var(--line);background:linear-gradient(150deg,var(--white),color-mix(in srgb,var(--surface) 55%,var(--white)));border-radius:26px;box-shadow:0 30px 65px -30px #0d214e55,0 4px 10px #17234206;padding:var(--s)}
+html[data-theme=dark] .sheet{background:linear-gradient(150deg,#1b2539,#101827);box-shadow:0 30px 65px -30px #0009}
+.caption,.breakdown{color:var(--muted);font-weight:550;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.caption span{display:flex;align-items:center;gap:6px;font-size:12px;padding:4px 0}
+.big small{font-size:.66em;letter-spacing:-.03em;margin-left:.08em;font-weight:550;color:var(--muted)}
+.curve .trace{stroke-linecap:round}
+.curve .active:after{content:"";position:absolute;left:50%;top:calc(var(--y) + 12px);bottom:0;border-left:1px dashed color-mix(in srgb,var(--blue) 48%,transparent)}
+.big{font-size:clamp(36px,4vw,54px);font-weight:700;letter-spacing:-.06em;line-height:1.1;margin-top:5px}
+.curve{position:relative;height:clamp(118px,13vw,170px);margin:30px 6% 55px;color:var(--blue);background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 33.33%}
+.curve svg{width:100%;height:100%;overflow:visible}
+.curve button{position:absolute;left:var(--x);top:0;width:14.285%;height:calc(100% + 38px);background:none;border:0;color:var(--muted);transform:translateX(-50%);cursor:pointer;font:550 12px/1.4 inherit;font-family:inherit;font-size:12px}
+.curve span,.curve b,.curve button:before{position:absolute;left:50%;transform:translateX(-50%)}
+.curve span{bottom:6px}
+.curve b,.curve button:before{top:var(--y);opacity:0;transition:opacity .15s}
+.curve button{height:100%}
+.curve span{bottom:-30px;padding:16px 0 0}
+.curve b{white-space:nowrap;background:var(--ink);color:var(--white);padding:6px 10px;border-radius:9px;transform:translate(-50%,calc(-100% - 14px))}
+.curve button:before{content:'';width:10px;height:10px;background:white;border:3px solid var(--blue);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 6px color-mix(in srgb,var(--blue) 16%,transparent)}
+.curve .active:before,.curve .active b{opacity:1}
+.curve .active span{color:var(--blue-dark);font-weight:700}
+.breakdown{background:color-mix(in srgb,var(--surface-strong) 58%,transparent);border-radius:16px;padding:16px 0;font-size:13px;text-align:center}
+.breakdown div{flex:1}
+.breakdown div+div{border-left:1px solid var(--line)}
+.breakdown strong{display:block;font-size:23px;letter-spacing:-.04em;color:var(--ink);line-height:1.35}
+@media(max-width:550px){.curve button{font-size:10px}.breakdown strong{font-size:19px}.breakdown div+div{padding-left:5%}.curve b{padding:5px 7px}.hero:before{inset:42% 0 0}}
+@media(prefers-reduced-motion:no-preference){
+.trace{stroke-dasharray:1;animation:ink 1.6s ease-out}
+.face{animation:hello 1s cubic-bezier(.25,1.3,.4,1)}
+.gaze{animation:blink 5s infinite}
+@keyframes ink{from{stroke-dashoffset:1}}
+@keyframes hello{from{transform:translateY(96px)}}
+@keyframes blink{0%,45%,49%,100%{scale:1}47%{scale:1 .1}}
+}
+@media(prefers-reduced-motion:reduce){.face,.gaze{transition:none}}
