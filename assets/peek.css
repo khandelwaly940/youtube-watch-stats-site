@@ -4,7 +4,7 @@ html[data-theme=dark] .hero h1 span{color:#ff515a}
 .version-link:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3546;margin:0 11px 1px 4px;box-shadow:0 0 0 4px #ff35461a,0 0 12px #ff354680}
 .hero .alternate{display:inline-flex;align-items:center;gap:6px;min-height:28px;font-size:13px;font-weight:600}
 .hero .alternate:after{content:"";height:6px;width:6px;border-top:1.6px solid;border-right:1.6px solid;transform:rotate(45deg)}
-.peek{position:relative;margin:68px auto 0;width:100%;max-width:600px;--cat:clamp(112px,26%,150px);--s:clamp(20px,3vw,36px)}
+.peek{position:relative;margin:58px auto 0;width:100%;max-width:600px;--cat:clamp(112px,26%,150px);--s:clamp(20px,3vw,36px)}
 .kit,.paws{position:absolute;width:var(--cat);right:9%;top:0;transform:translateY(-76%);pointer-events:none}
 .kit{clip-path:inset(-10% 0 23%);overflow:visible}
 .face,.gaze{transform-origin:90px 85px;transition:transform .35s ease}
@@ -14,26 +14,38 @@ html[data-theme=dark] .sheet{background:linear-gradient(150deg,#1b2539,#101827);
 .caption,.breakdown{color:var(--muted);font-weight:550;font-size:14px;display:flex;justify-content:space-between;align-items:center}
 .caption span{display:flex;align-items:center;gap:6px;font-size:12px;padding:4px 0}
 .big small{font-size:.66em;letter-spacing:-.03em;margin-left:.08em;font-weight:550;color:var(--muted)}
-.curve .trace{stroke-linecap:round}
+.curve .trace{stroke-linecap:round;filter:drop-shadow(0 3px 5px color-mix(in srgb,var(--blue) 25%,transparent))}
+.caption em{font-family:inherit;font-size:11px;font-style:normal;color:var(--blue-dark);margin:0 auto 0 10px;background:var(--surface-strong);padding:2px 8px;border-radius:8px}
+.sheet{box-shadow:0 25px 60px -30px #19377340,0 4px 8px #19377308}
+.hero-copy h1{font-size:clamp(2.7rem,5.4vw,4.55rem);letter-spacing:-.055em}
+.hero-copy .eyebrow{letter-spacing:.08em;margin-bottom:18px}
+.hero-copy .hero-lede{max-width:445px;line-height:1.55;text-wrap:pretty}
+.hero .button.primary[href*="chromewebstore"]:before{content:"";width:19px;height:19px;background:linear-gradient(white,white);mask:url(/assets/browser.svg) center/contain no-repeat}
+@media(max-width:900px){
+  .hero{gap:30px;padding:50px 0 60px}
+  .hero-copy{text-align:center;margin:auto}
+  .hero-copy h1{font-size:clamp(2.65rem,9vw,4rem);max-width:590px}
+  .hero-copy .hero-lede,.hero-copy .installs{margin-inline:auto}
+  .hero-copy .compatibility{margin-top:10px}
+}
+@media(max-width:390px){.caption em{font-size:10px;padding:2px 5px;margin-left:5px}.caption span{font-size:11px}.caption svg{display:none}.caption{font-size:12px}}
 .curve .active:after{content:"";position:absolute;left:50%;top:calc(var(--y) + 12px);bottom:0;border-left:1px dashed color-mix(in srgb,var(--blue) 48%,transparent)}
 .big{font-size:clamp(36px,4vw,54px);font-weight:700;letter-spacing:-.06em;line-height:1.1;margin-top:5px}
-.curve{position:relative;height:clamp(118px,13vw,170px);margin:30px 6% 55px;color:var(--blue);background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 33.33%}
+.curve{position:relative;height:clamp(118px,13vw,170px);margin:30px 6% 55px;color:var(--blue);background:linear-gradient(90deg,var(--white),transparent 12%,transparent 88%,var(--white)) 0 0/100% 1px no-repeat,linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 33.33%}
 .curve svg{width:100%;height:100%;overflow:visible}
-.curve button{position:absolute;left:var(--x);top:0;width:14.285%;height:calc(100% + 38px);background:none;border:0;color:var(--muted);transform:translateX(-50%);cursor:pointer;font:550 12px/1.4 inherit;font-family:inherit;font-size:12px}
+.curve button{position:absolute;left:var(--x);top:0;width:14.285%;height:100%;background:none;border:0;color:var(--muted);transform:translateX(-50%);cursor:pointer;font-weight:550;font-family:inherit;font-size:12px}
 .curve span,.curve b,.curve button:before{position:absolute;left:50%;transform:translateX(-50%)}
-.curve span{bottom:6px}
-.curve b,.curve button:before{top:var(--y);opacity:0;transition:opacity .15s}
-.curve button{height:100%}
+.curve b,.curve button:before{top:var(--y);opacity:0}
 .curve span{bottom:-30px;padding:16px 0 0}
 .curve b{white-space:nowrap;background:var(--ink);color:var(--white);padding:6px 10px;border-radius:9px;transform:translate(-50%,calc(-100% - 14px))}
 .curve button:before{content:'';width:10px;height:10px;background:white;border:3px solid var(--blue);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 6px color-mix(in srgb,var(--blue) 16%,transparent)}
-.curve .active:before,.curve .active b{opacity:1}
+.curve .active:before,.curve .active b{opacity:1;transition:opacity .12s}
 .curve .active span{color:var(--blue-dark);font-weight:700}
 .breakdown{background:color-mix(in srgb,var(--surface-strong) 58%,transparent);border-radius:16px;padding:16px 0;font-size:13px;text-align:center}
 .breakdown div{flex:1}
 .breakdown div+div{border-left:1px solid var(--line)}
 .breakdown strong{display:block;font-size:23px;letter-spacing:-.04em;color:var(--ink);line-height:1.35}
-@media(max-width:550px){.curve button{font-size:10px}.breakdown strong{font-size:19px}.breakdown div+div{padding-left:5%}.curve b{padding:5px 7px}.hero:before{inset:42% 0 0}}
+@media(max-width:550px){.curve button{font-size:10px}.breakdown strong{font-size:19px}.curve b{padding:5px 7px}.hero:before{inset:42% 0 0}}
 @media(prefers-reduced-motion:no-preference){
 .trace{stroke-dasharray:1;animation:ink 1.6s ease-out}
 .face{animation:hello 1s cubic-bezier(.25,1.3,.4,1)}

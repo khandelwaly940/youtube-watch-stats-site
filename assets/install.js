@@ -12,20 +12,15 @@
       group.prepend(other);
       other.className = 'button primary';
     }
-    if (!firefoxUrl) {
-      if (firefox) {
-        other.textContent = 'Firefox · Coming soon';
-        other.classList.add('pending');
-      }
-      if (firefox || !hero) continue;
-    }
+    if (!firefoxUrl && !firefox && !hero) continue;
     const link = document.createElement('a');
     link.href = firefoxUrl || '/support/#firefox';
     if (!firefoxUrl) link.setAttribute('aria-label', 'Firefox availability and requirements');
     link.rel = 'noreferrer';
     link.className = other.className;
-    link.textContent = !firefox ? (hero ? 'Firefox' : 'Try on Firefox instead')
-      : group.closest('.final-cta') ? 'View in Firefox Add-ons' : 'Add to Firefox';
+    if (!firefox) link.textContent = hero ? 'Firefox' : 'Try on Firefox instead';
+    else if (!firefoxUrl) link.textContent = 'Firefox availability';
+    else link.textContent = hero ? 'Add to Firefox' : 'View in Firefox Add-ons';
     other.replaceWith(link);
   }
 })();
