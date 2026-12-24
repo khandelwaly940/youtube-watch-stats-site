@@ -3,38 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What's New — YouTube Watch Stats</title>
-  <meta name="description" content="See the latest features, reliability improvements, and previous releases for YouTube Watch Stats.">
+  <title>What's New in v3.0 — YouTube Watch Stats</title>
+  <meta name="description" content="Explore dark mode, separate video ad time, Firefox support and improvements to tracking and Continue Watching in YouTube Watch Stats v3.0.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f172a">
-  <meta property="og:title" content="What's New in YouTube Watch Stats">
-  <meta property="og:description" content="Preview version 3.0 and explore current and earlier releases.">
+  <meta property="og:title" content="What's New in YouTube Watch Stats v3.0">
+  <meta property="og:description" content="Explore dark mode, Ad time and Firefox support in version 3.0.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ytstats.yashkhandelwal.me/whatsnew/">
-  <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/og-image.png">
+  <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/watch-stats-v3.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YouTube Watch Stats v3.0 with a sample week of watch time, videos, Shorts and Ad time.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://ytstats.yashkhandelwal.me/whatsnew/">
   <link rel="icon" href="/assets/logo.png">
   <script src="/assets/theme.js"></script>
-  <script defer src="/assets/motion.js"></script>
-  <link rel="stylesheet" href="/assets/site.css?v=motion1">
-  <link rel="stylesheet" href="/assets/updates.css">
+
+  <link rel="stylesheet" href="/assets/site.css?v=3.0">
+  <link rel="stylesheet" href="/assets/updates.css?v=3.0">
+  <script defer src="/assets/motion.js?v=3.0"></script>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="YouTube Watch Stats home"><img src="/assets/logo.png" width="40" height="40" alt=""><span>YouTube Watch Stats</span></a>
     <div class="header-actions">
-      <nav aria-label="Main navigation"><a href="/">Home</a><a href="/#features">Features</a><a href="/whatsnew/" aria-current="page">What's New</a><a href="/support/">Support</a></nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"></button>
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/whatsnew/" aria-current="page">What's New</a>
+        <a href="/support/">Support</a>
+      </nav>
+      <div class="display-controls">
+        <button type="button" data-motion-toggle hidden aria-label="Pause animations"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l13-8Z"/></svg></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main>
     <article class="release-shell">
       <header class="updates-heading">
-        <h1>Preview <span>v3.0</span></h1>
-        <button type="button" data-motion-toggle hidden>Play animations</button>
-        <a href="#previous-updates-title">Current &amp; past releases ↓</a>
+        <h1>What's New in <span>v3.0</span></h1>
+        <p>A new look, clearer insights and Firefox support.</p>
       </header>
 
       <section class="night" aria-labelledby="mode-title">
@@ -44,50 +55,51 @@
             <path fill="#9bc5ff" d="M38 3q1 11 11 11-10 0-11 11-1-11-11-11Q37 14 38 3M50 19q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5"/>
           </svg>
           <h2 id="mode-title">Dark mode</h2>
-          <p>Choose Light, Dark, or System for the popup and Full Stats.</p>
+          <p>Choose Light, Dark or System once. Your popup and Full Stats follow the same setting.</p>
           <p class="path">Full Stats <span>›</span> ••• <span>›</span> Appearance</p>
         </div>
         <picture class="release-media">
-          <source srcset="/assets/v3.0-dark-mode.png" media="(prefers-reduced-motion: reduce)">
+          <source srcset="/assets/v3.0-dark-mode.png" media="not all">
           <img src="/assets/v3.0-dark-mode.webp" width="720" height="405" alt="The Full Stats Appearance menu changes Watch Stats from Light to Dark mode.">
         </picture>
       </section>
 
       <section class="notes" aria-labelledby="notes-title">
-        <h2 id="notes-title">Coming in v3.0</h2>
+        <h2 id="notes-title">v3.0 Release Notes</h2>
         <div class="groups">
           <section>
             <h3>New Features</h3>
             <ol>
-              <li><strong>Dark Mode:</strong> Choose Light, Dark, or System for both views.</li>
-              <li><strong>Ad time:</strong> See video ad time separately in Full Stats.</li>
-              <li><strong>Firefox support:</strong> Coming soon to Firefox Add-ons for desktop Firefox 153+.</li>
+              <li><strong>Dark Mode:</strong> Match your device’s theme or choose your own.</li>
+              <li><strong>Ad time:</strong> Full Stats shows time spent on detected video ads separately from watch time.</li>
+              <li><strong>Firefox support:</strong> <a href="https://addons.mozilla.org/en-US/firefox/addon/youtube-watch-stats/">Get Watch Stats</a> for desktop Firefox 153+.</li>
             </ol>
           </section>
           <section>
             <h3>Bug Fixes &amp; Improvements</h3>
             <ol>
-              <li><strong>Reset Today:</strong> Only popup counters reset. History and totals stay intact.</li>
-              <li><strong>Tracking:</strong> Previews no longer add time to paused videos. Shorts loops count time, not extra views.</li>
+              <li><strong>Reset Today:</strong> Reset the popup counters without changing your history or Full Stats totals.</li>
+              <li><strong>Tracking:</strong> Video previews no longer add time to paused videos. Shorts loops add time, not extra views.</li>
               <li><strong>History:</strong> Custom dates stay selected after you reload.</li>
+              <li><strong>Continue Watching:</strong> If an ad is detected first, the resume prompt waits for the video.</li>
             </ol>
           </section>
         </div>
       </section>
 
-      <section class="release-archive" aria-labelledby="previous-updates-title">
-        <header class="release-archive-heading"><h2 id="previous-updates-title">Current &amp; past releases</h2></header>
+      <details class="release-archive" id="previous-updates-title">
+        <summary>Previous releases</summary>
         <details name="versions" class="release-entry">
-          <summary><span class="release-entry-version">v2.5</span><span class="release-entry-title">Continue Watching · Current release</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
+          <summary><span class="release-entry-version">v2.5</span><span class="release-entry-title">Continue Watching</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="past">
         <article class="release-featured">
           <div class="release-featured-copy">
-            <span class="release-badge">New</span>
+            <span class="release-badge">v2.5</span>
             <h3>Continue Watching</h3>
             <p>Resume unfinished videos from your saved position—or start over.</p>
           </div>
           <picture class="release-media">
-            <source srcset="/assets/continue-watching.png" media="(prefers-reduced-motion: reduce)">
+            <source srcset="/assets/continue-watching.png" media="not all">
             <img loading="lazy" src="/assets/continue-watching.webp" width="720" height="405" alt="Continue Watching resumes a video from its saved position.">
           </picture>
         </article>
@@ -131,7 +143,7 @@
           <summary><span class="release-entry-version">v1.2</span><span class="release-entry-title">Shorts support &amp; archive</span><span class="release-entry-chevron" aria-hidden="true">⌄</span></summary>
           <div class="release-entry-body"><ul><li><strong>Shorts Tracking:</strong> Now tracks YouTube Shorts separately!</li><li><strong>History:</strong> Separate history lists for Videos and Shorts.</li><li><strong>Archive:</strong> Videos older than 1 year are automatically archived.</li></ul></div>
         </details>
-      </section>
+      </details>
     </article>
   </main>
 

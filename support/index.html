@@ -4,75 +4,125 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — YouTube Watch Stats</title>
-  <meta name="description" content="Help, troubleshooting, and contact information for YouTube Watch Stats.">
+  <meta name="description" content="Find help with YouTube Watch Stats v3.0, including playback tracking, Continue Watching, Ad time, backups and moving between browsers.">
+  <meta property="og:title" content="Support — YouTube Watch Stats v3.0">
+  <meta property="og:description" content="Find help with YouTube Watch Stats v3.0, including playback tracking, Continue Watching, Ad time, backups and moving between browsers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ytstats.yashkhandelwal.me/support/">
+  <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/watch-stats-v3.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YouTube Watch Stats v3.0 with a sample week of watch time, videos, Shorts and Ad time.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f172a">
   <link rel="canonical" href="https://ytstats.yashkhandelwal.me/support/">
   <link rel="icon" href="/assets/logo.png">
   <script src="/assets/theme.js"></script>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=3.0">
+  <script defer src="/assets/motion.js?v=3.0"></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="/"><img src="/assets/logo.png" width="40" height="40" alt=""><span>YouTube Watch Stats</span></a>
-    <div class="header-actions"><nav aria-label="Main navigation"><a href="/">Home</a><a href="/#features">Features</a><a href="/whatsnew/">What's New</a><a href="/support/" aria-current="page">Support</a></nav><button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"></button></div>
+    <a class="brand" href="/" aria-label="YouTube Watch Stats home"><img src="/assets/logo.png" width="40" height="40" alt=""><span>YouTube Watch Stats</span></a>
+    <div class="header-actions">
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/whatsnew/">What's New</a>
+        <a href="/support/" aria-current="page">Support</a>
+      </nav>
+      <div class="display-controls">
+        <button type="button" data-motion-toggle hidden aria-label="Pause animations"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l13-8Z"/></svg></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
+    </div>
   </header>
   <main>
-    <article class="document-shell">
+    <article class="document-shell help">
       <header class="document-header">
-        <p class="eyebrow">Help when you need it</p>
-        <h1>Support</h1>
-        <p class="lede">Most issues can be resolved without resetting or deleting your data. Start with the safe checks below, or contact us with enough detail to investigate.</p>
+        <p class="eyebrow">Watch Stats v3.0 · Support</p>
+        <h1>How can we help?</h1>
+        <p class="lede">Find an answer below or <a href="#contact">contact support</a>.</p>
+        <nav class="topic-links" aria-label="Support topics">
+          <a href="#start">Getting started</a>
+          <a href="#tracking">Tracking &amp; statistics</a>
+          <a href="#resume">Continue Watching</a>
+          <a href="#backups">Data &amp; backups</a>
+        </nav>
       </header>
-      <div class="document-content">
-        <div class="support-grid">
-          <section class="support-card"><h2>Email support</h2><p><a href="mailto:ytstats@extensions.yashkhandelwal.me">ytstats@extensions.yashkhandelwal.me</a></p></section>
-          <section class="support-card"><h2>Privacy questions</h2><p>See exactly what is handled in the <a href="/privacy/">Privacy Policy</a>.</p></section>
-        </div>
-
-        <h2 id="firefox">Which browsers are supported?</h2>
-        <p>Use the <a href="https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj">Chrome Web Store</a> for desktop Chrome, Brave or Edge. The Firefox edition is coming to Firefox Add-ons for desktop Firefox 153 or later.</p>
-        <p>To check your version and site access, open your browser’s extensions page: <code>chrome://extensions</code>, <code>brave://extensions</code>, <code>edge://extensions</code> or <code>about:addons</code> in Firefox. Allow access to <code>www.youtube.com</code>. The Firefox edition does not run in private windows.</p>
-
-        <h2>Themes and tours (coming in v3.0)</h2>
-        <p>Open Full Stats and select the three dots. Choose <strong>Appearance</strong> to set Light, Dark or System for both views, or <strong>Take a tour</strong> to revisit the walkthrough.</p>
-
-        <h2>Tracking appears to have stopped</h2>
-        <ol>
-          <li>Keep the YouTube tab open and reload that tab once.</li>
-          <li>Open the extension popup and confirm that its statistics load normally.</li>
-          <li>Confirm YouTube Watch Stats is enabled and has access to this site.</li>
-          <li>Avoid clearing data or reinstalling before exporting a backup from Full Stats.</li>
-        </ol>
-
-        <h2>Continue Watching does not appear</h2>
-        <p>Continue Watching applies to eligible unfinished regular videos. It intentionally avoids very early positions, nearly completed videos, and Shorts. Check Continue Watching in the Full Stats menu.</p>
-
-        <h2>Ad time (coming in v3.0)</h2>
-        <p>Full Stats reports detected ads on regular videos separately from watch time. It does not separate ads on Shorts. Detection depends on the YouTube player, so the figure is an estimate.</p>
-
-        <h2>Moving to another browser?</h2>
-        <p>History is separate for each browser profile. Export a backup from Full Stats in your original browser, then choose Import Data in the new browser. This is a one-time transfer, not automatic sync.</p>
-        <p>Keep the original JSON file. The extension validates it and shows a summary before making changes. Choose Merge to add compatible history while avoiding duplicates, or Overwrite only when you intentionally want to replace tracking data.</p>
-
-        <h2>Report a problem</h2>
-        <p>Please include:</p>
-        <ul>
-          <li>Your extension version from the extensions page above</li>
-          <li>Your browser name and version</li>
-          <li>Whether the content was a regular video or a Short</li>
-          <li>The exact sequence that caused the issue</li>
-          <li>What you expected and what happened instead</li>
-          <li>A screenshot with personal account information removed, if useful</li>
-        </ul>
-        <div class="notice"><strong>Please protect your data</strong><p>Never email history backups, passwords, cookies or private account details.</p></div>
-
-        <h2>Data controls</h2>
-        <p>In v2.5, Reset Today affects today’s activity, including History. Export a backup first. In the upcoming v3.0, only the popup counters will reset. To delete records, use the deletion controls in Full Stats. Read each confirmation carefully because their scopes differ. Export a backup before a destructive operation when the history matters to you.</p>
-
-        <h2>Contact</h2>
-        <p>Choose Support from the Full Stats menu to open your email app, or email <a href="mailto:ytstats@extensions.yashkhandelwal.me">ytstats@extensions.yashkhandelwal.me</a>. Include “YouTube Watch Stats” and a short description in the subject line.</p>
-      </div>
+      <section class="faq" id="start">
+        <h2>Getting started</h2>
+        <details id="firefox">
+          <summary>Which browsers can I use?</summary>
+          <div><p>Install from the <a href="https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj">Chrome Web Store</a> for desktop Chrome, Brave or Edge, or from <a href="https://addons.mozilla.org/en-US/firefox/addon/youtube-watch-stats/">Firefox Add-ons</a> for desktop Firefox 153 or later. Watch Stats doesn’t run in Firefox private windows.</p></div>
+        </details>
+        <details>
+          <summary>How do I open my stats?</summary>
+          <div><p>Open your browser’s extensions menu and select <strong>YouTube Watch Stats</strong>. Pin it to your toolbar for quick access. The popup shows today’s activity. Choose <strong>Full Stats</strong> for charts, history and date ranges.</p></div>
+        </details>
+        <details>
+          <summary>Where can I change the theme or replay the tour?</summary>
+          <div><p>Open the three-dot menu in <strong>Full Stats</strong>. Choose <strong>Appearance</strong> to set Light, Dark or System for both views. Choose <strong>Take a tour</strong> to revisit the walkthrough.</p></div>
+        </details>
+      </section>
+      <section class="faq" id="tracking">
+        <h2>Tracking &amp; statistics</h2>
+        <details>
+          <summary>Why aren’t my stats updating?</summary>
+          <div><ol>
+              <li>Check that Watch Stats is enabled and has access to <code>www.youtube.com</code> in your browser’s extension settings.</li>
+              <li>Reload the YouTube tab, play a regular video for at least 15 seconds, then open the popup again.</li>
+              <li>Check the date range in Full Stats. Watch Stats doesn’t import earlier activity from your YouTube account.</li>
+            </ol>
+            <p>Before reinstalling or clearing browser data, <a href="#backups">export a backup</a> so you don’t lose your history.</p></div>
+        </details>
+        <details>
+          <summary>How are Shorts counted?</summary>
+          <div><p>The popup shows Shorts and their watch time separately from regular videos. Watching a Short loop adds watch time without counting an extra view for every loop.</p></div>
+        </details>
+        <details>
+          <summary>What does Ad time include?</summary>
+          <div><p>Full Stats shows an estimate of time spent watching detected ads on regular videos. That time is separate from Total time. Watch Stats doesn’t block or skip ads, and it doesn’t separate ads on Shorts.</p></div>
+        </details>
+        <details>
+          <summary>Does Reset Today erase my history?</summary>
+          <div><p>No. It resets only the video and Shorts counts and watch times in the popup. Full Stats keeps your history, charts and totals, even if you filter to today.</p></div>
+        </details>
+      </section>
+      <section class="faq" id="resume">
+        <h2>Continue Watching</h2>
+        <details>
+          <summary>Why didn’t I get a resume prompt?</summary>
+          <div><p>Check that <strong>Continue watching</strong> is on in the Full Stats menu. Reopen an unfinished regular video in the same browser profile. The video needs a recorded viewing session and a saved position past 30 seconds but before 90% of its duration. Shorts don’t show this prompt.</p></div>
+        </details>
+        <details>
+          <summary>What if an ad plays first?</summary>
+          <div><p>If Watch Stats detects an ad, it waits until the video returns before offering to resume. The ad’s playback position doesn’t replace your saved spot.</p></div>
+        </details>
+      </section>
+      <section class="faq" id="backups">
+        <h2>Data &amp; backups</h2>
+        <details>
+          <summary>How do I move my history to another browser?</summary>
+          <div><p>From the three-dot menu in <strong>Full Stats</strong>, choose <strong>Export data</strong>. Save the JSON file, then use <strong>Import data</strong> in the new browser or profile. Review the summary before confirming. This is a one-time transfer, not automatic sync.</p></div>
+        </details>
+        <details>
+          <summary>Should I choose Merge or Overwrite?</summary>
+          <div><p><strong>Merge</strong> adds new sessions and skips duplicates. <strong>Overwrite</strong> replaces your tracking data with the backup. Neither changes your current appearance or Continue Watching setting. Export your current data first if you want a way back.</p></div>
+        </details>
+        <details>
+          <summary>How do I delete my data?</summary>
+          <div><p>Use the deletion controls in Full Stats for individual records, or choose <strong>Delete all stats</strong> from the three-dot menu to clear tracking data in this profile. Read the confirmation carefully. Exported backup files are separate. <a href="/privacy/#controls">See your data controls</a>.</p></div>
+        </details>
+      </section>
+      <section class="contact-panel" id="contact">
+        <h2>Still need help?</h2>
+        <p>Tell us what you tried, what you expected and what happened. Include your browser and its version, the version beside Watch Stats in the popup, and whether you watched a video or a Short.</p>
+        <p>Hide personal details in screenshots. Never send history backups, passwords or cookies.</p>
+        <a class="button primary" href="mailto:ytstats@extensions.yashkhandelwal.me?subject=YouTube%20Watch%20Stats%20support">Contact support</a>
+        <span>ytstats@extensions.yashkhandelwal.me</span>
+      </section>
     </article>
   </main>
   <footer class="site-footer"><div><a class="brand brand-small" href="/"><img src="/assets/logo.png" width="30" height="30" alt=""><span>YouTube Watch Stats</span></a><p>YouTube is a trademark of Google LLC. This extension is not affiliated with or endorsed by YouTube or Google.</p></div><nav aria-label="Footer navigation"><a href="/privacy/">Privacy</a><a href="mailto:ytstats@extensions.yashkhandelwal.me">Contact</a></nav></footer>

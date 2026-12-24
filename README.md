@@ -6,7 +6,7 @@ Static public website for YouTube Watch Stats, deployed with GitHub Pages at `ht
 
 - `/` — product landing page
 - `/whatsnew/` — current and archived extension release notes
-- `/privacy/` — Chrome Web Store privacy policy
+- `/privacy/` — Extension and website privacy policy
 - `/support/` — support and troubleshooting
 
 ## Repository structure
@@ -14,11 +14,14 @@ Static public website for YouTube Watch Stats, deployed with GitHub Pages at `ht
 ```text
 index.html                  Landing page
 whatsnew/index.html         Public release notes and archive
-privacy/index.html          Public version 2.5 privacy policy
+privacy/index.html          Version 3.0 privacy policy for Chromium and Firefox
 support/index.html          Support and troubleshooting
 404.html                    Static not-found page
 assets/site.css             Shared responsive light/dark visual system
 assets/theme.js             Local-only theme preference
+assets/motion.js            Animation preference for the current tab
+assets/install.js           Browser-specific store links
+assets/peek.js              Homepage dashboard and cat interactions
 assets/                     Logo, social image, and feature media
 robots.txt                  Search crawler policy
 sitemap.xml                 Canonical public routes

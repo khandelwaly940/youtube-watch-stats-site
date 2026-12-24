@@ -1,9 +1,8 @@
 .release-shell {margin-top:40px}
-.updates-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.updates-heading{margin-bottom:30px}
 .updates-heading h1{margin:0;font-size:clamp(2.25rem,5vw,3.45rem)}
 .updates-heading h1 span{color:var(--blue-dark)}
-.updates-heading a{font-weight:600;font-size:.9rem;text-decoration:none;color:var(--muted)}
-.updates-heading a:hover{text-decoration:underline}
+.updates-heading p{text-wrap:balance;margin:12px 0 0;color:var(--muted);font-size:1.08rem}
 .night{display:grid;grid-template-columns: .68fr 1.32fr;align-items:center;gap:32px;padding:clamp(24px,4vw,44px);border-radius:26px;isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 125%,#6766c8,transparent 60%),linear-gradient(120deg,#0d1630,#20376a);color:white;border:1px solid #8196ea33}
 .night:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#bed5ff88 1px,transparent 1.5px) 0 0/73px 87px,radial-gradient(#c5e5ff66 1px,transparent 1.5px) 25px 11px/117px 119px;mask-image:linear-gradient(145deg,#000,transparent 58%)}
 .intro svg{display:block;filter:drop-shadow(0 0 18px #afcfff66);margin-bottom:20px}
@@ -13,7 +12,7 @@
 .path span{color:#a4bcff;margin-inline:4px}
 .night picture{border-color:#ffffff36;box-shadow:0 16px 50px #0004}
 .notes{margin-top:44px}
-.notes h2,.release-archive-heading h2{font-size:1.65rem}
+.notes h2{font-size:1.65rem}
 .groups{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,60px);border-block:1px solid var(--line);padding:26px 0}
 .groups h3{font-size:1.05rem}
 .groups ol{margin:14px 0 0;padding-left:1.25rem;color:var(--muted);font-size:.95rem}
@@ -21,8 +20,11 @@
 .groups li+li{margin-top:11px}
 .groups li::marker{font-weight:650;color:var(--blue-dark)}
 .groups strong{color:var(--ink);font-weight:650}
-.release-archive{margin-top:44px}
-.release-archive-heading{margin-bottom:16px}
+.groups a{color:var(--blue-dark);text-underline-offset:3px}
+.release-archive{margin-top:18px}
+.release-archive>summary{padding:12px 0;width:fit-content;color:var(--muted);font-size:.95rem;font-weight:600;cursor:pointer}
+.release-archive>summary:hover{color:var(--blue-dark)}
+.release-archive[open]>summary{margin-bottom:12px}
 #previous-updates-title{scroll-margin-top:24px}
 .past{padding-bottom:26px}
 @media(max-width:740px){
@@ -34,6 +36,6 @@
  .intro p{max-width:none;margin-bottom:0}
  .intro .path{margin-top:13px}
  .release-shell{margin-top:26px}
- .notes,.release-archive{margin-top:30px}
+ .notes{margin-top:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

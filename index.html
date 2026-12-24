@@ -5,26 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="co_hKrwLD9QETZOFB5Rgsbs3UpgO4xH7otTdvdOg4f0">
   <title>YouTube Watch Stats — Track watch time, videos and Shorts</title>
-  <meta name="description" content="Track YouTube watch time, videos and Shorts on desktop. Search your history and resume unfinished videos.">
+  <meta name="description" content="Track watch time across videos, Shorts and channels with YouTube Watch Stats v3.0 for Chromium and Firefox. Search your history and resume unfinished videos.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0f172a">
-  <meta property="og:title" content="YouTube Watch Stats">
+  <meta property="og:title" content="YouTube Watch Stats v3.0 — See where your YouTube time goes">
   <meta property="og:description" content="See how much time you spend on videos and Shorts, find past watches and pick up where you left off.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ytstats.yashkhandelwal.me/">
-  <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/og-image.png">
+  <meta property="og:image" content="https://ytstats.yashkhandelwal.me/assets/watch-stats-v3.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="YouTube Watch Stats viewing overview with watch time, videos, Shorts, and a seven-day chart.">
+  <meta property="og:image:alt" content="YouTube Watch Stats v3.0 with a sample week of watch time, videos, Shorts and Ad time.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://ytstats.yashkhandelwal.me/">
   <link rel="icon" href="/assets/logo.png">
   <script src="/assets/theme.js"></script>
-  <script defer src="/assets/motion.js"></script>
-  <script defer src="/assets/install.js"></script>
-  <script defer src="/assets/peek.js?v=motion1"></script>
-  <link rel="stylesheet" href="/assets/site.css?v=motion1">
-  <link rel="stylesheet" href="/assets/peek.css?v=motion1">
+
+  <script defer src="/assets/install.js?v=3.0"></script>
+  <script defer src="/assets/peek.js?v=3.0"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=3.0">
+  <link rel="stylesheet" href="/assets/peek.css?v=3.0">
+  <link rel="stylesheet" href="/assets/resume.css?v=3.0">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,11 +33,11 @@
       "name": "YouTube Watch Stats",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Desktop",
-      "softwareRequirements": "Chrome, Brave or Edge",
+      "softwareRequirements": "Chromium or Firefox 153+",
       "description": "Track YouTube watch time, videos, Shorts, rewatches, and viewing patterns in one clear dashboard.",
-      "softwareVersion": "2.5",
+      "softwareVersion": "3.0",
       "url": "https://ytstats.yashkhandelwal.me/",
-      "downloadUrl": "https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj",
+      "downloadUrl": ["https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj", "https://addons.mozilla.org/en-US/firefox/addon/youtube-watch-stats/"],
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -44,41 +45,42 @@
       }
     }
   </script>
+  <script defer src="/assets/motion.js?v=3.0"></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="YouTube Watch Stats home">
-      <img src="/assets/logo.png" width="40" height="40" alt="">
-      <span>YouTube Watch Stats</span>
-    </a>
+    <a class="brand" href="/" aria-label="YouTube Watch Stats home"><img src="/assets/logo.png" width="40" height="40" alt=""><span>YouTube Watch Stats</span></a>
     <div class="header-actions">
       <nav aria-label="Main navigation">
-        <a href="#features">Features</a>
+        <a href="/" aria-current="page">Home</a>
+        <a href="/#features">Features</a>
         <a href="/whatsnew/">What's New</a>
         <a href="/support/">Support</a>
       </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"></button>
+      <div class="display-controls">
+        <button type="button" data-motion-toggle hidden aria-label="Pause animations"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M8 5v14M16 5v14"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l13-8Z"/></svg></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color theme"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><a class="version-link" href="/whatsnew/">Preview v3.0 <span aria-hidden="true">→</span></a></p>
+        <p class="eyebrow"><a class="version-link" href="/whatsnew/">Explore v3.0 <span aria-hidden="true">→</span></a></p>
         <h1>See where your <span>YouTube</span> time goes.</h1>
-        <p class="hero-lede">Compare videos and Shorts, find what you watched last week, and pick up where you left off.</p>
+        <p class="hero-lede">Compare your YouTube watch time across videos, Shorts and channels.</p>
         <div class="installs">
           <a class="button primary" href="https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj" rel="noreferrer">Add to Chrome</a>
-          <span class="alternate">Firefox · Coming soon</span>
+          <a class="alternate" href="https://addons.mozilla.org/en-US/firefox/addon/youtube-watch-stats/" rel="noreferrer">Firefox</a>
         </div>
-        <button type="button" data-motion-toggle hidden>Play animations</button>
-        <p class="compatibility"><strong>v2.5</strong> for Chrome, Brave and Edge on desktop.</p>
+        <p class="compatibility"><strong>v3.0</strong> Built for Chromium and Firefox.</p>
       </div>
 
-      <div class="peek" role="group" aria-label="Sample weekly watch time. Choose a day to explore.">
+      <div class="peek" role="group" aria-label="Sample weekly watch time, top videos and top channels.">
         <svg class="kit" viewBox="0 0 180 122" aria-hidden="true">
           <g fill="white" stroke="#141829" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-            <g class="face">
+            <g class="peek-head"><g class="face">
               <path d="M29 95Q13 70 32 40Q32 -16 65 25Q90 19 115 25Q148 -16 148 40Q167 70 151 95"/>
               <path d="M42 33Q39 10 56 27M138 33Q141 10 124 27" fill="#ffa4ab" stroke="none"/>
               <path d="M36 62L15 58M35 71L13 74M144 62L165 58M145 71L167 74" stroke-width="3"/>
@@ -86,7 +88,7 @@
               <g transform="translate(61 57)"><ellipse rx="8" ry="9" fill="#101320"/><circle cx="-2" cy="-3" r="2.5"/></g><g transform="translate(119 57)"><ellipse rx="8" ry="9" fill="#101320"/><circle cx="-2" cy="-3" r="2.5"/></g>
               </g>
               <path d="M80 67q4 9 10 0q6 9 10 0M89 64h2" fill="none"/>
-              <path d="M47 71h5M128 71h5" stroke="#ffabb3" stroke-width="7"/>
+              <path d="M47 71h5M128 71h5" stroke="#ffabb3" stroke-width="7"/></g>
             </g>
           </g>
         </svg>
@@ -94,30 +96,72 @@
           <svg class="paws" viewBox="0 0 180 122" aria-hidden="true">
           <g transform="translate(48 94)" stroke="#141829" fill="white"><rect x="-17" y="-12" width="34" height="26" rx="13" stroke-width="4"/><path d="M-5 12v-6M5 12v-6" stroke-width="2.5" stroke-linecap="round"/></g><g transform="translate(132 94)" stroke="#141829" fill="white"><rect x="-17" y="-12" width="34" height="26" rx="13" stroke-width="4"/><path d="M-5 12v-6M5 12v-6" stroke-width="2.5" stroke-linecap="round"/></g>
           </svg>
-          <div class="caption">Watch time <em>v3.0 preview</em> <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>Last 7 days</span></div>
-          <div class="big">12<small>h</small> 24<small>m</small></div>
-          <div class="curve">
-            <svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true">
-              <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".35"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
-              <path fill="url(#wash)" d="M0 108 C42 108 58 80 100 80 S160 96 200 96 S260 33 300 33 S360 82 400 82 S460 47 500 47 S560 70 600 70 V180H0Z"/><path fill="none" stroke="currentColor" stroke-width="3.5" vector-effect="non-scaling-stroke" pathLength="1" class="trace" d="M0 108 C42 108 58 80 100 80 S160 96 200 96 S260 33 300 33 S360 82 400 82 S460 47 500 47 S560 70 600 70"/>
-            </svg>
-            <button type="button" style="--x:0%;--y:60%" aria-label="Mon: 72 minutes"><span>Mon</span><b>1h 12m</b></button>
-            <button type="button" style="--x:16.666666666666668%;--y:44.44444444444444%" aria-label="Tue: 100 minutes"><span>Tue</span><b>1h 40m</b></button>
-            <button type="button" style="--x:33.333333333333336%;--y:53.33333333333333%" aria-label="Wed: 84 minutes"><span>Wed</span><b>1h 24m</b></button>
-            <button type="button" style="--x:50%;--y:18.333333333333332%" aria-label="Thu: 147 minutes"><span>Thu</span><b>2h 27m</b></button>
-            <button type="button" style="--x:66.66666666666667%;--y:45.55555555555556%" aria-label="Fri: 98 minutes"><span>Fri</span><b>1h 38m</b></button>
-            <button type="button" style="--x:83.33333333333333%;--y:26.11111111111111%" aria-label="Sat: 133 minutes"><span>Sat</span><b>2h 13m</b></button>
-            <button type="button" style="--x:100%;--y:38.888888888888886%" aria-label="Sun: 110 minutes"><span>Sun</span><b>1h 50m</b></button>
+          <div class="dash-top">
+            <span class="yt-mark">YT</span>Watch Stats <span class="build">v3.0</span>
+            <span class="period">Last 7 days</span>
           </div>
-          <div class="breakdown"><div>Videos<strong>35</strong></div><div>Shorts<strong>46</strong></div><div>Ad time<strong>18m</strong></div></div>
+          <div class="summary">
+            <div>Total videos<strong>35</strong></div><div>Total Shorts<strong>46</strong></div>
+            <div>Total time<strong>12h 24m</strong></div><div>Ad time<strong>18m</strong></div>
+          </div>
+          <div class="viewport">
+            <div class="reel">
+              <section class="report chart">
+                <div class="report-head">Watch Time <small>(minutes)</small>
+                  <div class="chart-mode" role="group" aria-label="Chart style">
+                    <button aria-label="Bar chart" aria-pressed="true"><svg viewBox="0 0 18 18"><path d="M4 15V9M9 15V3M14 15V6"/></svg></button>
+                    <button aria-label="Line chart" aria-pressed="false"><svg viewBox="0 0 18 18"><path d="m2 14 5-8 4 4 5-7"/></svg></button>
+                  </div>
+                </div>
+                <div class="plot">
+                  <div class="scale" aria-hidden="true"><span>180</span><span>120</span><span>60</span><span>0</span></div>
+                  <svg class="line" viewBox="0 0 700 180" preserveAspectRatio="none" aria-hidden="true">
+                    <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#ef4444" stop-opacity=".24"/><stop offset="1" stop-color="#ef4444" stop-opacity=".01"/></linearGradient></defs>
+                    <path fill="url(#wash)" d="M50 108L150 80 250 96 350 33 450 82 550 47 650 70V180H50Z"/>
+                    <path fill="none" stroke="#ef4444" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" vector-effect="non-scaling-stroke" pathLength="1" d="M50 108L150 80 250 96 350 33 450 82 550 47 650 70"/>
+                  </svg>
+                  <button style="--i:0;--amount:40%"><span>Mon</span><b>1h 12m</b></button>
+                  <button style="--i:1;--amount:55.55555555555556%"><span>Tue</span><b>1h 40m</b></button>
+                  <button style="--i:2;--amount:46.666666666666664%"><span>Wed</span><b>1h 24m</b></button>
+                  <button style="--i:3;--amount:81.66666666666667%"><span>Thu</span><b>2h 27m</b></button>
+                  <button style="--i:4;--amount:54.44444444444444%"><span>Fri</span><b>1h 38m</b></button>
+                  <button style="--i:5;--amount:73.88888888888889%"><span>Sat</span><b>2h 13m</b></button>
+                  <button style="--i:6;--amount:61.11111111111111%"><span>Sun</span><b>1h 50m</b></button>
+                </div>
+              </section>
+              <section class="report videos">
+                <div class="report-head">Top videos</div>
+                <ol>
+                  <li style="--i:0"><span class="art" aria-hidden="true"></span><div><strong>A walk through the Alps</strong><small>Field Notes</small></div><div class="rank"><b>2×</b><small>48m</small></div></li>
+                  <li style="--i:1"><span class="art" aria-hidden="true"></span><div><strong>Inside the Milky Way</strong><small>Night Sky</small></div><div class="rank"><b>1×</b><small>36m</small></div></li>
+                  <li style="--i:2"><span class="art" aria-hidden="true"></span><div><strong>Building a quieter desk</strong><small>Studio Sunday</small></div><div class="rank"><b>1×</b><small>21m</small></div></li>
+                </ol>
+              </section>
+              <section class="report channels">
+                <div class="report-head">Top Channels</div>
+                <ol>
+                  <li style="--i:0;--amount:100%"><span class="art" aria-hidden="true">F</span><div><strong>Field Notes</strong><small>6 videos</small></div><i></i><b>2h 18m</b></li>
+                  <li style="--i:1;--amount:77%"><span class="art" aria-hidden="true">N</span><div><strong>Night Sky</strong><small>4 videos</small></div><i></i><b>1h 46m</b></li>
+                  <li style="--i:2;--amount:42%"><span class="art" aria-hidden="true">S</span><div><strong>Studio Sunday</strong><small>3 videos</small></div><i></i><b>58m</b></li>
+                </ol>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="chapters" role="group" aria-label="Explore Full Stats examples">
+          <button aria-pressed="true">Watch time</button>
+          <button aria-pressed="false">Top videos</button>
+          <button aria-pressed="false">Top channels</button>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Getting started">
-      <div><strong>Add the extension</strong><span>Pin it for quick access to Today.</span></div>
-      <div><strong>Watch as usual</strong><span>Tracking starts when you play a video or Short.</span></div>
-      <div><strong>Open Full Stats</strong><span>Choose a date range to explore your week.</span></div>
+    <section class="quickstart" id="get-started" aria-label="Getting started">
+      <ol>
+        <li><div><strong>Add Watch Stats</strong><span>Pin it to your toolbar.</span></div></li>
+        <li><div><strong>Watch as usual</strong><span>Play a video or Short.</span></div></li>
+        <li><div><strong>Open Full Stats</strong><span>Compare your daily totals.</span></div></li>
+      </ol>
     </section>
 
     <section class="section" id="features">
@@ -128,10 +172,23 @@
       </div>
       <div class="feature-grid">
         <article class="feature-card feature-card-wide">
-          <picture class="feature-demo">
-            <source srcset="/assets/continue-watching.png" media="(prefers-reduced-motion: reduce)">
-            <img src="/assets/continue-watching.webp" width="720" height="405" loading="lazy" alt="Continue Watching offers to resume an unfinished video from 10 minutes and 15 seconds.">
-          </picture>
+          <div class="resume-demo" role="img" aria-label="Continue watching? Choose Start over or Continue. The example resumes at 10:15 of 18:00.">
+            <img class="resume-film" src="/assets/resume-desk.jpg" alt="" width="1672" height="941" loading="lazy">
+            <div class="resume-dialog" aria-hidden="true">
+              <strong>Continue watching?</strong>
+              <span>Resume from 10:15</span>
+              <div class="resume-actions">Start over
+                <span>Continue
+                  <svg viewBox="0 0 22 26" fill="#111827" stroke="white" stroke-width="1.8" stroke-linejoin="round"><path d="M2 2v19l5-5 4 8 4-2-4-8h8Z"/></svg>
+                </span>
+              </div>
+            </div>
+            <div class="resume-clock" aria-hidden="true">
+              <div class="resume-track"><i></i></div>
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg>
+              10:1<span><b>5</b><b>6</b><b>7</b><b>8</b></span> / 18:00
+            </div>
+          </div>
           <div class="feature-card-copy">
             <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4-7.48M21 3v6h-6M10 8.5l5 3.5-5 3.5z"/></svg></span>
             <h3>Continue Watching</h3>
@@ -141,7 +198,7 @@
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18Zm0 4v5l3.5 2"/></svg></span>
           <h3>Watch-time insights</h3>
-          <p>Compare videos and Shorts by day. Coming in v3.0: see detected video ad time separately.</p>
+          <p>Compare videos and Shorts by day. Full Stats shows detected video ad time separately.</p>
         </article>
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm5 12 6 6M7 8h6m-6 4h3"/></svg></span>
@@ -151,25 +208,24 @@
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M6 14l5-5 4 3 6-7m-5 0h5v5"/></svg></span>
           <h3>Viewing patterns</h3>
-          <p>Explore date ranges, trends, top videos, and frequently watched channels.</p>
+          <p>Choose a date range to see which videos and channels you watched most.</p>
         </article>
         <article class="feature-card">
           <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h17l-4-4m5 12H4l4 4"/></svg></span>
           <h3>Portable data</h3>
-          <p>Moving browsers? Export a backup, then import it in your new browser. History doesn’t sync automatically.</p>
+          <p>Moving to another browser? Export your history and import it there. Browsers don’t sync automatically.</p>
         </article>
       </div>
     </section>
 
     <section class="final-cta">
-      <img src="/assets/logo.png" width="72" height="72" alt="">
       <div>
         <h2>What will your first week look like?</h2>
         <p>Add Watch Stats to your desktop browser to start tracking.</p>
       </div>
       <div class="installs">
-          <a class="button primary" href="https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj" rel="noreferrer">View in Chrome Web Store</a>
-          <span class="alternate">Firefox · Coming soon</span>
+          <a class="button primary" href="https://chromewebstore.google.com/detail/youtube-watch-stats/njeffekcpmmllcaiofokpcgpadcckknj" rel="noreferrer">Add to Chrome</a>
+          <a class="alternate" href="https://addons.mozilla.org/en-US/firefox/addon/youtube-watch-stats/" rel="noreferrer">Firefox</a>
         </div>
     </section>
   </main>
