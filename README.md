@@ -2,6 +2,22 @@
 
 Static public website for YouTube Watch Stats, deployed with GitHub Pages at `https://ytstats.yashkhandelwal.me`.
 
+## Support email
+
+Run from this repository with Node.js. Use the command instead of editing the
+address manually. It checks the current HTML against `config/contact.json`,
+preserves mail subjects and updates the static pages and config together.
+
+```sh
+node scripts/update-contact.mjs --check
+node scripts/update-contact.mjs --email help@example.com --dry-run
+node scripts/update-contact.mjs --email help@example.com
+```
+
+Review the diff and publish the website. Check store dashboard fields separately.
+No extension rebuild or Worker change is needed. Add new contact pages to the
+script's inventory when adding routes.
+
 ## Routes
 
 - `/` — product landing page

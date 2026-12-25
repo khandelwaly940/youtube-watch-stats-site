@@ -21,10 +21,12 @@
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css?v=3.0">
   <script defer src="/assets/motion.js?v=3.0"></script>
+  <link rel="stylesheet" href="/assets/coffee.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/" aria-label="YouTube Watch Stats home"><img src="/assets/logo.png" width="40" height="40" alt=""><span>YouTube Watch Stats</span></a>
+    <a data-brew target="_blank" rel="noopener noreferrer" href="https://buymeacoffee.com/brew4yash"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a3 3 0 0 1 0 6h-2M7 5V3m4 2V2m4 3V3"/></svg>Buy me a coffee</a>
     <div class="header-actions">
       <nav aria-label="Main navigation">
         <a href="/">Home</a>
@@ -87,6 +89,13 @@
         <h2>Backups and imports</h2>
         <p>Export creates a readable JSON file on your device. It can contain history, session details, totals and preferences. Keep it private. Anyone with the file may be able to read it.</p>
         <p>Import validates the file you select locally. <strong>Merge</strong> adds new sessions and skips duplicates. <strong>Overwrite</strong> replaces tracking data. Neither option uploads your file or changes your current interface or Continue Watching settings.</p>
+
+        <h2>Optional support</h2>
+        <p>Donations are optional. The coffee links and QR code take you to Buy Me a Coffee, which processes payments under its own privacy policy. We don’t embed a payment widget or send your viewing history to the payment service.</p>
+        <p>Buy Me a Coffee can notify our Cloudflare Worker about contributions, refunds and membership changes. For recognition we store a keyed email identifier, payment or subscription identifier, status and relevant dates, not card details. If you choose email verification, Resend delivers a one-time code. We use keyed identifiers for abuse limits and to link a verified browser to support records. Contact us below to request removal.</p>
+
+        <p>Choose “Already supported?” in Full Stats to send your checkout email to the verification service. It processes your IP address for abuse prevention. Codes expire after ten minutes. Verifying links a random token to this browser profile. The extension uses it to check for a matching payment when you return or when a reminder is due. These checks don’t send watch history. The badge and reminder preferences stay on this device.</p>
+        <p>To stop checks and revoke the token, open Full Stats → ⋯ → Manage support → Disconnect device while online. Removing the extension clears the local token but doesn’t cancel a membership or erase payment records.</p>
 
         <h2>Website and support</h2>
         <p>This website remembers your theme in local storage and your animation preference in the current tab’s session storage. These settings are separate from the extension and aren’t sent to us.</p>
