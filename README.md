@@ -1,6 +1,6 @@
 # YouTube Watch Stats website
 
-Static public website for YouTube Watch Stats, deployed with GitHub Pages at `https://ytstats.yashkhandelwal.me`.
+Static public website for YouTube Watch Stats, deployed at `https://ytstats.dev` on GitHub Pages.
 
 ## Support email
 
@@ -51,13 +51,13 @@ Serve the repository root with any static HTTP server. Root-relative links requi
 
 ## Deployment
 
-GitHub Pages publishes the `main` branch from the repository root. The custom subdomain uses the committed `CNAME` and serves the public website independently from the extension repository.
+GitHub Pages publishes the `main` branch from the repository root. The custom domain uses the committed `CNAME` and serves the public website independently from the extension repository.
 
 The site intentionally has no analytics, cookies, forms, backend, or third-party JavaScript.
 
 ## HTTPS status
 
-Verified 3 August 2026: plain HTTP redirects permanently to HTTPS, and `/`, `/whatsnew/`, `/privacy/`, `/support/`, `/robots.txt`, and `/sitemap.xml` all return successful HTTPS responses without authentication.
+Check HTTPS for `/`, `/whatsnew/`, `/privacy/`, `/support/`, `/donate/`, `/robots.txt` and `/sitemap.xml` after deployment. Keep the legacy hostname proxied through Cloudflare for path- and query-preserving 301 redirects. Leave the GitHub domain verification TXT and email DNS records in place.
 
 ## Search indexing launch
 
@@ -65,8 +65,8 @@ The repository supplies crawlable links, canonical HTTPS URLs, `robots.txt`, `si
 
 Owner actions after HTTPS enforcement:
 
-1. Add or open the `yashkhandelwal.me` Domain property in Google Search Console and complete its DNS TXT verification.
-2. Submit `https://ytstats.yashkhandelwal.me/sitemap.xml` in the Sitemaps report.
+1. Add or open the `ytstats.dev` Domain property in Google Search Console and complete its DNS TXT verification.
+2. Submit `https://ytstats.dev/sitemap.xml` in the Sitemaps report.
 3. Use URL Inspection → Test live URL → Request indexing for `/`, `/whatsnew/`, `/privacy/`, and `/support/`.
 4. Put the website URL in the Chrome Web Store listing and retain the repository homepage link so the new site has authoritative inbound links.
 5. Optionally import the verified Search Console property into Bing Webmaster Tools and submit the same sitemap.

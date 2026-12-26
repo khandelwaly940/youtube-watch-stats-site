@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ytstats.yashkhandelwal.me/sitemap.xml
+Sitemap: https://ytstats.dev/sitemap.xml
