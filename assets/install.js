@@ -1,16 +1,14 @@
 (() => {
-  const firefox = /Firefox\//i.test(navigator.userAgent);
+  if (!/Firefox\//i.test(navigator.userAgent)) return;
   for (const group of document.querySelectorAll('.installs')) {
-    const [chrome, mozilla] = group.querySelectorAll('a');
-    const pending = mozilla.pathname === '/support/';
-    const [primary, secondary] = firefox ? [mozilla, chrome] : [chrome, mozilla];
-    group.prepend(primary);
-    primary.className = 'button primary';
-    primary.textContent = firefox ? (pending ? 'Firefox availability' : 'Add to Firefox') : 'Add to Chrome';
-    secondary.className = 'button secondary';
-    secondary.textContent = firefox ? 'Chrome' : (pending ? 'Firefox info' : 'Firefox');
-    secondary.setAttribute('aria-label', !firefox && pending ? secondary.textContent : 'Add to ' + secondary.textContent);
-    primary.dataset.browser = firefox ? 'firefox' : 'chrome';
-    secondary.dataset.browser = firefox ? 'chrome' : 'firefox';
+    const chrome = group.querySelector('[data-browser="chrome"]');
+    const firefox = group.querySelector('[data-browser="firefox"]');
+    if (!chrome || !firefox) continue;
+    group.prepend(firefox);
+    firefox.className = 'button primary';
+    firefox.textContent = 'Firefox Add-ons';
+    chrome.className = 'button secondary';
+    chrome.textContent = 'Chrome';
+    chrome.setAttribute('aria-label', 'Chrome Web Store');
   }
 })();
