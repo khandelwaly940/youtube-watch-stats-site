@@ -6,9 +6,9 @@
     if (!chrome || !firefox) continue;
     group.prepend(firefox);
     firefox.className = 'button primary';
-    firefox.textContent = 'Firefox Add-ons';
+    firefox.textContent = 'Firefox · Coming soon';
     chrome.className = 'button secondary';
-    chrome.textContent = 'Chrome';
+    chrome.textContent = 'Chrome v2.5';
     chrome.setAttribute('aria-label', 'Chrome Web Store');
   }
 })();
